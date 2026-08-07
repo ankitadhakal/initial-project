@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/css/post_job.css">
+    <title>Post your joi</title>
+</head>
+
+<body>
+    <main>
+        <form id="publish-job-form">
+
+            <div class="form-heading">
+                <h1>Basic job publishing form</h1>
+                <hr>
+            </div>
+
+            <div class="job-title-container">
+
+                <label for="job-title">Job Title :</label>
+                <input placeholder="your answer" type="text" id="job-title">
+
+            </div>
+
+            <div class="company-name-container">
+
+                <label for="company-name">Company Name:</label>
+                <input placeholder="your answer" type="text" id="company-name">
+
+            </div>
+
+            <div class="field-of-study-container">
+
+                <label for="field-of-study">Field of study :</label>
+                <select name="field-of-study" id="field-of-study">
+                    <option value="csit">CSIT</option>
+                    <option value="civil">CIVIL</option>
+                    <option value="bba">BBA</option>
+                </select>
+
+            </div>
+
+            <div class="location-container">
+
+                <label for="location">Location :</label>
+                <select name="location" id="location">
+                    <option value="kathmandu">Kathmandu</option>
+                    <option value="biratnagar">Biratnagar</option>
+                    <option value="pokhara">Pokhara</option>
+                </select>
+
+            </div>
+
+            <div class="description-container">
+
+                <label for="description">Description</label>
+                <textarea placeholder="your answer" name="description" id="description"></textarea>
+
+            </div>
+
+            <button id="publish-job">Publish</button>
+
+        </form>
+    </main>
+</body>
+
+</html>
