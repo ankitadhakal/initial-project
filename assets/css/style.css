@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f7f6;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+}
+
+:root {
+    --primaryColor: #0e3b65;
+    --secondaryColor: #1d2d44;
+}
+
+.nav-bar {
+    background-color: var(--primaryColor);
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-bar div {
+    padding: 20px;
+}
+
+.nav-bar h1 {
+    float: left;
+}
+
+.nav-bar span {
+    background-color: #00a994;
+    float: right;
+    padding: 2px;
+}
+
+ul {
+    display: flex;
+    padding: 30px;
+}
+
+li {
+    list-style-type: none;
+    margin: 0px 10px;
+}
+
+a {
+    font-weight: 600;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: none;
+    color: white;
+    padding: 5px;
+}
+
+a:hover {
+    cursor: pointer;
+}
+
+.CTA {
+    background-color: #f9d064;
+    color: var(--primaryColor);
+}
+
+.course-filtering {
+    background-color: var(--secondaryColor);
+    padding: 30px;
+    position: relative;
+}
+
+.motive {
+    font-weight: bold;
+    font-size: larger;
+    margin: 10px 0px;
+}
+
+.input-fields {
+    background-color: white;
+    z-index: 1;
+    position: absolute;
+    margin: 5px 0px;
+    padding: 10px 20px;
+    display: flex;
+    top: 90px;
+    right: 50%;
+    transform: translateY(-50%);
+    transform: translateX(50%);
+    border: 2px solid #e0e8f3;
+}
+
+.input-fields select {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    padding: 5px;
+    border-radius: 10px;
+    transition: background-color .8s ease-in;
+}
+
+.input-fields select:hover {
+    transition: background-color .8s ease-out;
+    cursor: pointer;
+    background-color: rgb(185, 183, 183);
+
+}
+
+.input-fields div {
+    border: 1px solid rgba(177, 176, 176, 0.712);
+    margin: 0px 20px;
+    background-color: #f9fafc;
+    display: flex;
+    padding: 8px 50px;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-weight: bold;
+}
+
+.filter-jobs {
+    background-color: #00a994;
+    outline: none;
+    border: none;
+    font-weight: bold;
+    color: white;
+    width: 250px;
+}
+
+.filter-jobs:hover {
+    background-color: #028a7a;
+    cursor: pointer;
+    transition: background-color .5s ease-in;
+}
+
+.featured-opportunities {
+    color: var(--secondaryColor);
+    margin: 50px;
+    padding: 30px;
+    background-color: white;
+}
+
+.opportunities-card {
+    border-left: 7px solid var(--secondaryColor);
+    
+    padding: 20px;
+}
+
+.tag{
+    background-color: #e1f2fa;
+    padding: 4px 20px;
+}
+
+.apply-now{
+    background-color: var(--secondaryColor);
+    padding: 10px;
+    border: none;
+    outline: none;
+    color: white;
+    font-weight: bold;
+}
+
+footer {
+    background-color: var(--secondaryColor);
+    padding: 30px;
+}
+
+footer p {
+    margin: 10px 0px;
+}
+
+.language,
+.path {
+    color: rgb(138, 137, 137);
+}

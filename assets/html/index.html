@@ -1,12 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../css/style.css">
     <title>SideQuest</title>
 </head>
+
 <body>
-    
+
+    <header>
+        <nav class="nav-bar">
+            <div>
+                <h1>Nepal Career Hub</h1> <span>For NEPAL</span>
+            </div>
+            <ul>
+                <li><a href="">Find jobs</a></li>
+                <li><a href="">Skill Hub</a></li>
+                <li><a class="CTA" href="">+ Post job</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="course-filtering">
+
+            <p class="motive">Bridging Education & Employment for Students in Nepal</p>
+            <p class="path">Discover field-specific internships, entry-level jobs, and skill workshops tailored for your
+                major.</p>
+
+            <div class="input-fields">
+
+
+                <div class="course">
+                    <p class="field">Field:</p>
+                    <select name="course" id="course-select">
+                        <option value="bsc-csit">Bsc-Csit</option>
+                        <option value="bca">BCA</option>
+                        <option value="bit">BIT</option>
+                        <option value="bsc">BSc</option>
+                        <option value="bim">BIM</option>
+                    </select>
+
+                </div>
+                <div class="location">
+                    <p class="location">Location:</p>
+                    <select name="course" id="course-select">
+                        <option value="all-nepal">All nepal</option>
+                        <option value="bca">BCA</option>
+                        <option value="bit">BIT</option>
+                        <option value="bsc">BSc</option>
+                        <option value="bim">BIM</option>
+                    </select>
+
+                </div>
+                <div class="internsip">
+                    <p class="type">Type:</p>
+                    <select name="course" id="course-select">
+                        <option value="internship">internship</option>
+                        <option value="bca">BCA</option>
+                        <option value="bit">BIT</option>
+                        <option value="bsc">BSc</option>
+                        <option value="bim">BIM</option>
+                    </select>
+
+                </div>
+                <button class="filter-jobs">Filter jobs</button>
+            </div>
+        </div>
+
+
+        <div class="featured-opportunities">
+            <div class="opportunities-card">
+                <h2 class="featured-heading">featured opportunities</h2>
+                <div class="details">
+
+                    <p>junior web Developer intern (PHP / MYSQL)</p>
+                    <p class="language company-details">TechNepal Pvt. Ltd. | Location: Kathmandu | Stipend: NRs.
+                        15,000/mo</p>
+                    <p>We are looking for a motivated CSIT/IT student with foundational knowledge of HTML, CSS, PHP &
+                        MySQL.</p>
+                    <p>PHP, MySQL, Git, Responsive Design</p>
+                </div>
+                <div class="interaction">
+                    <span class="tag">It/BSc CSIT</span>
+                    <button class="apply-now">Apply Now -></button>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p class="slogan">Nepal Career Hub - Connecting Students & Employers Across Nepal</p>
+        <p class="language">Built with HTML, CSS, JavaScript, PHP & MYSQL</p>
+    </footer>
+
 </body>
+
 </html>
