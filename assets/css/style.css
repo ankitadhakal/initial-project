@@ -204,6 +204,7 @@ a:hover {
     outline: none;
     color: white;
     font-weight: bold;
+    cursor: pointer;
 }
 
 footer {
