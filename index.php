@@ -15,25 +15,63 @@ $result = mysqli_query($conn, $sql);
 </head>
 <body>
 
-    <header>
-        <h1>Nepal Career Hub</h1>
-        <nav>
-            <a href="index.php">Find Jobs</a>
-            <a href="post_job.php">+ Post a Job</a>
-        </nav>
-    </header>
+    <!-- Aarosh's Navigation Bar -->
+    <div class="nav-bar">
+        <div>
+            <h1>Nepal Career Hub</h1>
+            <span>For NEPAL</span>
+        </div>
+        <ul>
+            <li><a href="index.php">Find jobs</a></li>
+            <li><a href="#">Skill Hub</a></li>
+            <li><a href="post_job.php" class="CTA">+ Post job</a></li>
+        </ul>
+    </div>
 
-    <main style="padding: 20px; max-width: 900px; margin: 0 auto;">
-        <h2>Available Opportunities</h2>
-        <!-- Loop through jobs -->
+    <!-- Aarosh's Hero Banner & Filter Bar -->
+    <div class="course-filtering">
+        <div class="motive">
+            <p>Bridging Education & Employment for Students in Nepal</p>
+        </div>
+
+        <div class="input-fields">
+            <div>Field: BSc-CSIT</div>
+            <div>Location: All nepal</div>
+            <div>Type: internship</div>
+            <button class="filter-jobs">Filter jobs</button>
+        </div>
+    </div>
+
+    <!-- Aarosh's Featured Opportunities Section -->
+    <div class="featured-opportunities">
+        <h2 class="featured-heading">featured opportunities (Showing results)</h2>
+
+        <!-- MySQL Data Loop using Aarosh's exact CSS class names -->
         <?php while ($row = mysqli_fetch_assoc($result)): ?>
-            <div style="border: 1px solid #ccc; padding: 15px; margin-bottom: 15px; border-radius: 5px;">
-                <h3><?php echo $row['title']; ?></h3>
-                <p><strong>Company:</strong> <?php echo $row['company_name']; ?> | <strong>Location:</strong> <?php echo $row['location']; ?></p>
-                <p><?php echo $row['description']; ?></p>
+            <div class="opportunities-card">
+                <div class="details">
+                    <p><?php echo $row['title']; ?></p>
+                    <p class="language"><?php echo $row['company_name']; ?> | Location: <?php echo $row['location']; ?> | <?php echo $row['job_type']; ?></p>
+                    <p class="path"><?php echo $row['description']; ?></p>
+                    <p class="skills">SKILLS: <?php echo $row['skills']; ?></p>
+                </div>
+                <div class="interaction">
+                    <span class="tag"><?php echo $row['field_of_study']; ?></span>
+                    <button class="apply-now">Apply Now -></button>
+                </div>
             </div>
         <?php endwhile; ?>
-    </main>
+
+    </div>
+
+    <!-- Aarosh's Footer -->
+    <footer>
+        <p>Nepal Career Hub - Connecting Students & Employers Across Nepal</p>
+        <p>Built with HTML, CSS, JavaScript, PHP & MYSQL</p>
+    </footer>
+
+</body>
+</html>
 
 </body>
 </html>
