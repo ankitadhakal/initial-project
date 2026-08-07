@@ -136,20 +136,68 @@ a:hover {
     margin: 50px;
     padding: 30px;
     background-color: white;
+    display: grid;
+    gap: 30px;
 }
 
+.featured-heading {
+    margin: 15px 0px;
+}
+
+
 .opportunities-card {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid rgba(177, 176, 176, 0.712);
     border-left: 7px solid var(--secondaryColor);
-    
     padding: 20px;
 }
 
-.tag{
-    background-color: #e1f2fa;
-    padding: 4px 20px;
+.details {
+    padding: 5px;
 }
 
-.apply-now{
+
+.details p {
+    margin: 10px 0px;
+    font-size: small;
+}
+
+.details p:first-child {
+    font-size: larger;
+    font-weight: bold;
+}
+
+.skills {
+    color: #028a7a;
+    font-weight: bold;
+}
+
+.interaction {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.tag {
+    background-color: #e1f2fa;
+    padding: 4px 20px;
+    color: var(--primaryColor);
+    font-weight: bold;
+    font-size: small;
+}
+
+.orrange {
+    background-color: #fbf4c8;
+    color: #7b4f21;
+}
+
+.semi-green {
+    background-color: #d9fae5;
+    color: #1f603a;
+}
+
+.apply-now {
     background-color: var(--secondaryColor);
     padding: 10px;
     border: none;
