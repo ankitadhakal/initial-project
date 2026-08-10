@@ -4,6 +4,10 @@ require_once 'config/db.php';
 // Fetch all jobs from database
 $sql = "SELECT * FROM jobs ORDER BY id DESC";
 $result = mysqli_query($conn, $sql);
+if (!$result) {
+    die("Database query failed: " . mysqli_error($conn));
+}
+?>
 ?>
 <!DOCTYPE html>
 <html lang="en">
